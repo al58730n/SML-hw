@@ -1,0 +1,4 @@
+> val f = fn: real * real → real;
+> val it = 8.5: real;
+> val it = 22.5: real;
+> val it = 1.5: real;
