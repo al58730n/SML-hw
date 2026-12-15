@@ -1,0 +1,15 @@
+> val btempty = btempty: ∀ 'a . 'a BinaryTree;
+> val bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+> datatype 'a BinaryTree = {
+    con btempty = btempty: ∀ 'a . 'a BinaryTree;
+    con bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+  };
+> val preorder = fn: ∀ 'a . 'a BinaryTree → 'a list;
+> val postorder = fn: ∀ 'a . 'a BinaryTree → 'a list;
+> val Expression = bt ("+", bt ("*", bt ("+", bt ("…", …), bt …), bt ("*", bt (…), bt …)), bt ("*", bt ("1", btempty, btempty), bt ("6", btempty, …))): string BinaryTree;
+> val it = ["+", "*", "+", "2", "5", "*", "3", "4", "*", "1", "6"]: string list;
+> val it = ["x"]: string list;
+> val it = []: string list;
+> val it = ["2", "5", "+", "3", "4", "*", "*", "1", "6", "*", "+"]: string list;
+> val it = ["x"]: string list;
+> val it = []: string list;

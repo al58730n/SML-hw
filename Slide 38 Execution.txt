@@ -1,0 +1,4 @@
+> val reverse = fn: ∀ 'a . 'a list → 'a list;
+> val it = [3, 2, 1]: int list;
+> val it = [3.4, 2.3, 1.2]: real list;
+> val it = []: int list;

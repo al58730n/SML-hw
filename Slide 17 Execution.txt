@@ -1,0 +1,4 @@
+> val double = fn: int → int;
+> val it = 444: int;
+> val it = 30: int;
+> val it = 0: int;

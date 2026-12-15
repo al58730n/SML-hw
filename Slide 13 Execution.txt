@@ -1,0 +1,3 @@
+> val it = 3: int;
+> val it = 7: int;
+> val it = 12: int;

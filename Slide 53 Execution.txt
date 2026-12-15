@@ -1,0 +1,20 @@
+> val btempty = btempty: ∀ 'a . 'a BinaryTree;
+> val bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+> datatype 'a BinaryTree = {
+    con btempty = btempty: ∀ 'a . 'a BinaryTree;
+    con bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+  };
+> val left_subtree = fn: ∀ 'a . 'a BinaryTree → 'a BinaryTree;
+> val right_subtree = fn: ∀ 'a . 'a BinaryTree → 'a BinaryTree;
+> val label_has_nil_argument = label_has_nil_argument: exn;
+> val label = fn: ∀ 'a . 'a BinaryTree → 'a;
+> val Tree = bt (2, btempty, bt (3, btempty, bt (7, bt (6, bt (5, btempty, …), btempty), bt (8, btempty, btempty)))): int BinaryTree;
+> val it = btempty: int BinaryTree;
+> val it = bt (1, btempty, btempty): int BinaryTree;
+> val it = btempty: int BinaryTree;
+> val it = bt (3, btempty, bt (7, bt (6, bt (5, btempty, btempty), btempty), bt (8, btempty, btempty))): int BinaryTree;
+> val it = bt (7, btempty, btempty): int BinaryTree;
+> val it = btempty: int BinaryTree;
+> val it = 2: int;
+> val it = 7: int;
+> val it = ~1: int;

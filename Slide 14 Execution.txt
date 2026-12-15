@@ -1,0 +1,16 @@
+> val sqrt = fn: real → real;
+> val it = 5: int;
+> val it = 12: int;
+> val it = 0: int;
+> val it = 1.4142135623730951: real;
+> val it = 3.0: real;
+> val it = 0.0: real;
+> val it = false: bool;
+> val it = true: bool;
+> val it = false: bool;
+> val it = false: bool;
+> val it = true: bool;
+> val it = false: bool;
+> val it = true: bool;
+> val it = false: bool;
+> val it = true: bool;

@@ -1,0 +1,4 @@
+> val length = fn: ∀ ''a . ''a list → int;
+> val it = 3: int;
+> val it = 4: int;
+> val it = 0: int;

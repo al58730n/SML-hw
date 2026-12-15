@@ -1,0 +1,3 @@
+> val it = []: ∀ 'a . 'a list;
+> val it = []: int list;
+> val it = []: bool list;

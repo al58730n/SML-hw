@@ -1,0 +1,7 @@
+> val concat = fn: ∀ ''a . ''a list * ''a list → ''a list;
+> val it = []: ''~A list, ''~A free;
+> val it = [4]: int list;
+> val it = [4]: int list;
+> val it = [1, 2, 3]: int list;
+> val it = [4]: int list;
+> val it = [4]: int list;

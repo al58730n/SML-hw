@@ -1,0 +1,6 @@
+> val it = 1: int;
+> val it = [1, 2]: int list;
+> val it = 7: int;
+> val it = [2, 3]: int list;
+> val it = [[3]]: int list list;
+> val it = []: int list;

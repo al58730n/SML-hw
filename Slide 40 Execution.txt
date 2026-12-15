@@ -1,0 +1,4 @@
+> val reverse = fn: ∀ ''a . ''a list → ''a list;
+> val it = [3, 2, 1]: int list;
+> val it = []: ''~A list, ''~A free;
+> val it = [20, 15, 10, 5]: int list;

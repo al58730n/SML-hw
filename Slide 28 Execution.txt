@@ -1,0 +1,6 @@
+> val it = [5]: int list;
+> val it = [1, 2, 3]: int list;
+> val it = [[1, 2], [3], [4, 5, 6, 7]]: int list list;
+> val it = true: bool;
+> val it = false: bool;
+> val it = true: bool;

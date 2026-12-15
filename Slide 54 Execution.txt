@@ -1,0 +1,16 @@
+> val btempty = btempty: ∀ 'a . 'a BinaryTree;
+> val bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+> datatype 'a BinaryTree = {
+    con btempty = btempty: ∀ 'a . 'a BinaryTree;
+    con bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+  };
+> val Tree = bt (2, btempty, bt (3, btempty, bt (7, bt (6, bt (5, btempty, …), btempty), bt (8, btempty, btempty)))): int BinaryTree;
+> val Tree1 = bt (3, btempty, btempty): int BinaryTree;
+> val Tree2 = bt (5, bt (1, btempty, btempty), btempty): int BinaryTree;
+> val Tree3 = bt (7, bt (4, btempty, btempty), bt (12, btempty, btempty)): int BinaryTree;
+> val Tree4 = bt ("*", bt ("/", bt ("-", bt ("…", …), bt …), bt ("5", btempty, …)), bt ("exp", bt ("+", bt (…), bt …), bt ("3", btempty, …))): string BinaryTree;
+> val Expression = bt ("+", bt ("*", bt ("+", bt ("…", …), bt …), bt ("*", bt (…), bt …)), bt ("*", bt ("1", btempty, btempty), bt ("6", btempty, …))): string BinaryTree;
+> val lookup = fn: int BinaryTree * int → bool;
+> val it = true: bool;
+> val it = true: bool;
+> val it = false: bool;

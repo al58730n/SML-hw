@@ -1,0 +1,14 @@
+> val Zero = Zero: Nat;
+> val Suc = Suc: Nat → Nat;
+> datatype Nat = {
+    con Zero = Zero: Nat;
+    con Suc = Suc: Nat → Nat;
+  };
+> val natint = fn: Nat → int;
+> val intnat = fn: int → Nat;
+> val it = 3: int;
+> val it = 0: int;
+> val it = 1: int;
+> val it = Suc (Suc (Suc Zero)): Nat;
+> val it = Zero: Nat;
+> val it = Suc (Suc Zero): Nat;

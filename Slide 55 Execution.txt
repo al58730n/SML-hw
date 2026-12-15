@@ -1,0 +1,24 @@
+> val btempty = btempty: ∀ 'a . 'a BinaryTree;
+> val bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+> datatype 'a BinaryTree = {
+    con btempty = btempty: ∀ 'a . 'a BinaryTree;
+    con bt = bt: ∀ 'a . 'a * 'a BinaryTree * 'a BinaryTree → 'a BinaryTree;
+  };
+> val Tree = bt (2, btempty, bt (3, btempty, bt (7, bt (6, bt (5, btempty, …), btempty), bt (8, btempty, btempty)))): int BinaryTree;
+> val Expression = bt ("+", bt ("*", bt ("+", bt ("…", …), bt …), bt ("*", bt (…), bt …)), bt ("*", bt ("1", btempty, btempty), bt ("6", btempty, …))): string BinaryTree;
+> val lookup = fn: int BinaryTree * int → bool;
+> val inorder = fn: ∀ 'a . 'a BinaryTree → 'a list;
+> val preorder = fn: ∀ 'a . 'a BinaryTree → 'a list;
+> val postorder = fn: ∀ 'a . 'a BinaryTree → 'a list;
+> val it = false: bool;
+> val it = true: bool;
+> val it = false: bool;
+> val it = [2, 3, 5, 6, 7, 8]: int list;
+> val it = ["2", "+", "5", "*", "3", "*", "4", "+", "1", "*", "6"]: string list;
+> val it = []: int list;
+> val it = [2, 3, 7, 6, 5, 8]: int list;
+> val it = ["+", "*", "+", "2", "5", "*", "3", "4", "*", "1", "6"]: string list;
+> val it = []: int list;
+> val it = [5, 6, 8, 7, 3, 2]: int list;
+> val it = ["2", "5", "+", "3", "4", "*", "*", "1", "6", "*", "+"]: string list;
+> val it = []: int list;

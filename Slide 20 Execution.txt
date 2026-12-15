@@ -1,0 +1,4 @@
+> val gcd = fn: int * int → int;
+> val it = 6: int;
+> val it = 1: int;
+> val it = 5: int;

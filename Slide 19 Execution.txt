@@ -1,0 +1,4 @@
+> val factorial = fn: int → int;
+> val it = 120: int;
+> val it = 3628800: int;
+> val it = 1: int;

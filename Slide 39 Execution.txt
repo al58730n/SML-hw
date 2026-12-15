@@ -1,0 +1,4 @@
+> val fact = fn: int → int;
+> val it = 1: int;
+> val it = 120: int;
+> val it = 5040: int;

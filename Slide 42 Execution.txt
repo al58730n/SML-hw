@@ -1,0 +1,5 @@
+> val apply = fn: ∀ ''a 'b . (''a → 'b) * ''a list → 'b list;
+> val double = fn: int → int;
+> val it = [2, 6, 10, 14]: int list;
+> val it = [0, ~4]: int list;
+> val it = []: int list;

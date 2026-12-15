@@ -1,0 +1,12 @@
+> val it = ~1.2: real;
+> val it = 1500000000000.0: real;
+> val it = 2.5: real;
+> val it = ~12: int;
+> val it = 14: int;
+> val it = 8: int;
+> val it = true: bool;
+> val it = false: bool;
+> val it = false: bool;
+> val it = "nine": string;
+> val it = "": string;
+> val it = "SML": string;

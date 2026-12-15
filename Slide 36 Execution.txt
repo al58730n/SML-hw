@@ -1,0 +1,3 @@
+> val it = false: bool;
+> val it = false: bool;
+> val it = true: bool;

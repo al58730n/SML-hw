@@ -1,0 +1,4 @@
+> val doubleall = fn: int list → int list;
+> val it = [2, 6, 10, 14]: int list;
+> val it = [0, ~4, 8]: int list;
+> val it = []: int list;
