@@ -1,0 +1,20 @@
+Slide 30 - List constructors
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+List construction and equality
+------------------------------
+Test 1:
+Input: [1,2,3]=1::[2,3];
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: [5]=5::[];
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: [2,1]=1::[2];
+Expected: false : bool
+Actual SOSML output: [paste here]
+

@@ -1,0 +1,20 @@
+Slide 35 - Reverse a list
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+reverse
+-------
+Test 1:
+Input: reverse [1,2,3];
+Expected: [3,2,1] : int list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: reverse nil;
+Expected: [] : list (type may be weak or polymorphic)
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: reverse [5,10,15,20];
+Expected: [20,15,10,5] : int list
+Actual SOSML output: [paste here]
+

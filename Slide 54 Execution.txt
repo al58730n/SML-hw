@@ -1,0 +1,22 @@
+Slide 54 - Sample binary trees
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+lookup
+------
+Test 1:
+Input: lookup(Tree,6);
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: lookup(Tree2,1);
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: lookup(Tree3,5);
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Source note: All five sample definitions on slide 54 are preserved. The lookup definition is copied from slide 49.
+

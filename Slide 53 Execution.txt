@@ -1,0 +1,56 @@
+Slide 53 - Binary tree processing
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+left_subtree
+------------
+Test 1:
+Input: left_subtree(Tree);
+Expected: btempty : int BinaryTree
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: left_subtree(bt(5,bt(1,btempty,btempty),btempty));
+Expected: bt(1,btempty,btempty) : int BinaryTree
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: left_subtree(btempty : int BinaryTree);
+Expected: btempty : int BinaryTree
+Actual SOSML output: [paste here]
+
+right_subtree
+-------------
+Test 1:
+Input: right_subtree(Tree);
+Expected: bt(3,btempty,bt(7,bt(6,bt(5,btempty,btempty),btempty),bt(8,btempty,btempty))) : int BinaryTree (display may truncate)
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: right_subtree(bt(5,btempty,bt(7,btempty,btempty)));
+Expected: bt(7,btempty,btempty) : int BinaryTree
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: right_subtree(btempty : int BinaryTree);
+Expected: btempty : int BinaryTree
+Actual SOSML output: [paste here]
+
+label
+-----
+Test 1:
+Input: label(Tree);
+Expected: 2 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: label(bt(7,btempty,btempty));
+Expected: 7 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: (label(btempty : int BinaryTree) handle label_has_nil_argument => ~1);
+Expected: ~1 : int (handled empty-tree exception)
+Actual SOSML output: [paste here]
+
+Source note: The slide image confirms the underscores. The third label test catches the expected exception so the file continues running.
+

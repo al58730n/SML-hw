@@ -1,0 +1,39 @@
+Slide 24 - Lists
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+List literals
+-------------
+Test 1:
+Input: [1,2,3];
+Expected: [1,2,3] : int list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: [true,false,true];
+Expected: [true,false,true] : bool list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: [[1,2,3],[4,5],[6]];
+Expected: [[1,2,3],[4,5],[6]] : int list list
+Actual SOSML output: [paste here]
+
+Empty list
+----------
+Test 1:
+Input: [];
+Expected: [] : polymorphic list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: ([] : int list);
+Expected: [] : int list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: ([] : string list);
+Expected: [] : string list
+Actual SOSML output: [paste here]
+
+Source note: The intentionally ill-typed list [1,[2]] is omitted.
+

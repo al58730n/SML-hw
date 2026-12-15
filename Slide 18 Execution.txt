@@ -1,0 +1,20 @@
+Slide 18 - Maximum
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+max
+---
+Test 1:
+Input: max(3,2,2);
+Expected: 3 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: max(2,9,5);
+Expected: 9 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: max(2,5,9);
+Expected: 9 : int
+Actual SOSML output: [paste here]
+

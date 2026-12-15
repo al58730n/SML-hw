@@ -1,0 +1,22 @@
+Slide 51 - Expression tree and inorder
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+inorder on expression trees
+---------------------------
+Test 1:
+Input: inorder(Expression);
+Expected: ["2","+","5","*","3","*","4","+","1","*","6"] : string list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: inorder(bt("x",btempty,btempty));
+Expected: ["x"] : string list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: inorder(btempty : string BinaryTree);
+Expected: [] : string list
+Actual SOSML output: [paste here]
+
+Source note: The datatype and traversal are from slides 48 and 50.
+

@@ -1,0 +1,71 @@
+Slide 15 - Simple types
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+Real
+----
+Test 1:
+Input: ~1.2;
+Expected: ~1.2 : real
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: 1.5e12;
+Expected: 1500000000000.0 : real (display may use exponent notation)
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: 2.5;
+Expected: 2.5 : real
+Actual SOSML output: [paste here]
+
+Integer
+-------
+Test 1:
+Input: ~12;
+Expected: ~12 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: 14;
+Expected: 14 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: 3+5;
+Expected: 8 : int
+Actual SOSML output: [paste here]
+
+Boolean
+-------
+Test 1:
+Input: true;
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: not(true);
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: false;
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+String
+------
+Test 1:
+Input: "nine";
+Expected: "nine" : string
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: "";
+Expected: "" : string
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: "SML";
+Expected: "SML" : string
+Actual SOSML output: [paste here]
+

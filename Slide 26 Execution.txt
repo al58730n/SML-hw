@@ -1,0 +1,37 @@
+Slide 26 - Head and tail
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+hd
+--
+Test 1:
+Input: hd[1,2,3];
+Expected: 1 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: hd[[1,2],[3]];
+Expected: [1,2] : int list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: hd[7];
+Expected: 7 : int
+Actual SOSML output: [paste here]
+
+tl
+--
+Test 1:
+Input: tl[1,2,3];
+Expected: [2,3] : int list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: tl[[1,2],[3]];
+Expected: [[3]] : int list list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: tl[7];
+Expected: [] : int list
+Actual SOSML output: [paste here]
+

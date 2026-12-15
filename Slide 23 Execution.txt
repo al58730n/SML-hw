@@ -1,0 +1,39 @@
+Slide 23 - Tuple selection
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+Tuple selectors
+---------------
+Test 1:
+Input: #1(t1);
+Expected: 1 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: #2(#2(t2));
+Expected: 6 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: #3(t3);
+Expected: "nine" : string
+Actual SOSML output: [paste here]
+
+Additional selector examples
+----------------------------
+Test 1:
+Input: #1(t2);
+Expected: 4 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: #2(t2);
+Expected: (5.0,6) : real * int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: #2(t1);
+Expected: 2 : int
+Actual SOSML output: [paste here]
+
+Source note: The intentional error #4(t3) is omitted.
+

@@ -1,0 +1,22 @@
+Slide 20 - Greatest common divisor
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+gcd
+---
+Test 1:
+Input: gcd(12,30);
+Expected: 6 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: gcd(1,20);
+Expected: 1 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: gcd(125,56345);
+Expected: 5 : int
+Actual SOSML output: [paste here]
+
+Source note: Additional original example: gcd(126,2357) = 1. The subtraction-based algorithm expects positive inputs.
+

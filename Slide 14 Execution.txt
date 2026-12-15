@@ -1,0 +1,90 @@
+Slide 14 - Arithmetic and Boolean operations
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+Addition
+--------
+Test 1:
+Input: 3+2;
+Expected: 5 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: 8+4;
+Expected: 12 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: 0+0;
+Expected: 0 : int
+Actual SOSML output: [paste here]
+
+Square root
+-----------
+Test 1:
+Input: sqrt(2.0);
+Expected: approximately 1.41421356237309 : real
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: sqrt(9.0);
+Expected: 3.0 : real
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: sqrt(0.0);
+Expected: 0.0 : real
+Actual SOSML output: [paste here]
+
+Negation
+--------
+Test 1:
+Input: not(true);
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: not(false);
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: not(3=3);
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Conjunction
+-----------
+Test 1:
+Input: true andalso false;
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: true andalso true;
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: false andalso true;
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Disjunction
+-----------
+Test 1:
+Input: true orelse false;
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: false orelse false;
+Expected: false : bool
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: false orelse true;
+Expected: true : bool
+Actual SOSML output: [paste here]
+
+Source note: The slide uses sqrt without a qualifier; val sqrt = Math.sqrt provides the standard Basis Library binding. Disjunction is mentioned on the slide; its tests were added.
+

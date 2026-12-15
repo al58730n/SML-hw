@@ -1,0 +1,22 @@
+Slide 29 - Concatenation examples
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+concat
+------
+Test 1:
+Input: concat([1,2],[3]);
+Expected: [1,2,3] : int list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: concat([],[1,2]);
+Expected: [1,2] : int list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: concat([1,2],[]);
+Expected: [1,2] : int list
+Actual SOSML output: [paste here]
+
+Source note: The function definition comes from slide 31 so this file runs independently.
+

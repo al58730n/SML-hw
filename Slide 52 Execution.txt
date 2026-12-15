@@ -1,0 +1,37 @@
+Slide 52 - Expression tree preorder and postorder
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+preorder on expression trees
+----------------------------
+Test 1:
+Input: preorder(Expression);
+Expected: ["+","*","+","2","5","*","3","4","*","1","6"] : string list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: preorder(bt("x",btempty,btempty));
+Expected: ["x"] : string list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: preorder(btempty : string BinaryTree);
+Expected: [] : string list
+Actual SOSML output: [paste here]
+
+postorder on expression trees
+-----------------------------
+Test 1:
+Input: postorder(Expression);
+Expected: ["2","5","+","3","4","*","*","1","6","*","+"] : string list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: postorder(bt("x",btempty,btempty));
+Expected: ["x"] : string list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: postorder(btempty : string BinaryTree);
+Expected: [] : string list
+Actual SOSML output: [paste here]
+

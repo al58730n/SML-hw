@@ -1,0 +1,20 @@
+Slide 39 - Pattern matching factorial
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+fact
+----
+Test 1:
+Input: fact(0);
+Expected: 1 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: fact(5);
+Expected: 120 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: fact(7);
+Expected: 5040 : int
+Actual SOSML output: [paste here]
+

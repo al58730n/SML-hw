@@ -1,0 +1,20 @@
+Slide 19 - Factorial
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+factorial
+---------
+Test 1:
+Input: factorial(5);
+Expected: 120 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: factorial(10);
+Expected: 3628800 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: factorial(0);
+Expected: 1 : int
+Actual SOSML output: [paste here]
+

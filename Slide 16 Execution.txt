@@ -1,0 +1,20 @@
+Slide 16 - Binding names to values
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+Value bindings
+--------------
+Test 1:
+Input: three;
+Expected: 3 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: five;
+Expected: 5 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: three + five;
+Expected: 8 : int
+Actual SOSML output: [paste here]
+

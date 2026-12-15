@@ -1,0 +1,39 @@
+Slide 43 - Exponentiation and higher-order apply
+EXPECTED RESULTS ONLY - NOT EXECUTED IN SOSML
+
+apply with square
+-----------------
+Test 1:
+Input: apply(square,[2,3,4]);
+Expected: [4,9,16] : int list
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: apply(square,[0,~2]);
+Expected: [0,4] : int list
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: apply(square,[]);
+Expected: [] : int list
+Actual SOSML output: [paste here]
+
+exp
+---
+Test 1:
+Input: exp(2,3);
+Expected: 8 : int
+Actual SOSML output: [paste here]
+
+Test 2:
+Input: exp(3,2);
+Expected: 9 : int
+Actual SOSML output: [paste here]
+
+Test 3:
+Input: exp(5,0);
+Expected: 1 : int
+Actual SOSML output: [paste here]
+
+Source note: The agreed exception exp1 is omitted: exp1 x y-1 needs parentheses around y-1. The apply example is retained from this slide.
+
